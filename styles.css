@@ -10,6 +10,15 @@
   --shadow: rgba(0,0,0,0.1) 0 4px 20px;
 }
 *{box-sizing:border-box}
+html {
+  scroll-behavior: smooth;
+}
+
+/* offset anchor targets so fixed navbar doesn’t cover them */
+[id] {
+  scroll-margin-top: 80px;
+}
+
 html,body{height:100%}
 body{
   margin:0;
